@@ -39,12 +39,17 @@
   * javac -d out src/ParteA.java
   * java -cp out ParteA
   * Para realizar pruebas del funcionamiento solamente se debe cambiar los valores de las constantes `NUMERO_PEDIDOS` y `NUMERO_HILOS` y darle al Play o usar los comandos anteriormente citados.
+  * Fuentes: `Sesion1_MultiHilo_Grabada`, `Sesion3_MultiHilo_Directo` y `PracticaUD1`.
 
 * Parte B:
   * javac -d out src/ParteB.java 
   * java -cp out ParteB
+  * Fuentes: `Sesion2_Multihilo_Grabada` y `Sesion2_MultiHilo_Directo`.
 
 * Parte C:
+  * javac -d out src/ParteC.java
+  * java -cp out ParteC inseguro (para usar modo inseguro) o java -cp out ParteC (para usar modo seguro)
+  * Fuentes: `Sesion3_MultiHilo_Grabada` y `Sesion3_MultiHilo_Directo`.
 
 
 
